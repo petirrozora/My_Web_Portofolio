@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lyrics Finder</title>
+    <link rel="stylesheet" href="lyrics.css">
+</head>
+<body>
+
+    <div class="svg-orbs">
+        <!-- Pink -->
+        <svg class="orb-svg orb-svg1" width="500" height="500">
+            <defs>
+                <radialGradient id="grad1" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="rgba(255,107,170,0.55)" />
+                    <stop offset="100%" stop-color="rgba(255,107,170,0)" />
+                </radialGradient>
+            </defs>
+            <circle cx="250" cy="250" r="250" fill="url(#grad1)"></circle>
+        </svg>
+
+        <!-- Aqua -->
+        <svg class="orb-svg orb-svg2" width="400" height="400">
+            <defs>
+                <radialGradient id="grad2" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="rgba(78,205,196,0.55)" />
+                    <stop offset="100%" stop-color="rgba(78,205,196,0)" />
+                </radialGradient>
+            </defs>
+            <circle cx="200" cy="200" r="200" fill="url(#grad2)"></circle>
+        </svg>
+
+        <!-- Orange -->
+        <svg class="orb-svg orb-svg3" width="450" height="450">
+            <defs>
+                <radialGradient id="grad3" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="rgba(255,180,80,0.55)" />
+                    <stop offset="100%" stop-color="rgba(255,180,80,0)" />
+                </radialGradient>
+            </defs>
+            <circle cx="225" cy="225" r="225" fill="url(#grad3)"></circle>
+        </svg>
+    </div>
+
+    <div class="container">
+        <div class="title">
+            <h1>🎵 Lyrics Finder</h1>
+            <p>Discover the words to your favorite songs</p>
+        </div>
+
+        <div class="inputs">
+            <div class="input-group">
+                <label for="artist">🎤 Artist Name</label>
+                <input id="artist" type="text" placeholder="e.g. Coldplay">
+            </div>
+            <div class="input-group">
+                <label for="title">🎼 Song Title</label>
+                <input id="title" type="text" placeholder="e.g. Yellow">
+            </div>
+            <button class="search-btn" id="btnLyrics">🔍 Search Lyrics</button>
+        </div>
+
+        <div id="lyricsBox"></div>
+    </div>
+
+    <script src="lyrics.js"></script>
+</body>
+</html>

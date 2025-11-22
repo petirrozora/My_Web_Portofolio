@@ -1,0 +1,490 @@
+/* SVG Glow Orb Background – SUPER SMOOTH */
+.svg-orbs {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.orb-svg {
+    position: absolute;
+    filter: blur(35px);
+    opacity: 0.38;
+    animation: float-svg 22s ease-in-out infinite;
+}
+
+/* Posisi orbs */
+.orb-svg1 {
+    top: -120px;
+    left: -80px;
+    width: 380px;
+}
+
+.orb-svg2 {
+    right: -120px;
+    top: 35%;
+    width: 300px;
+    animation-delay: -7s;
+}
+
+.orb-svg3 {
+    left: 25%;
+    bottom: -130px;
+    width: 420px;
+    animation-delay: -14s;
+}
+
+/* Animasi super halus tanpa glitch */
+@keyframes float-svg {
+    0%, 100% {
+        transform: translate(0,0) scale(1);
+    }
+    33% {
+        transform: translate(30px, -35px) scale(1.05);
+    }
+    66% {
+        transform: translate(-25px, 25px) scale(0.96);
+    }
+}
+
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0f0c29;
+    background: linear-gradient(to right, #24243e, #302b63, #0f0c29);
+    min-height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 20px;
+    position: relative;
+    overflow-y: auto; /* ← biar bisa scroll */
+    overflow-x: hidden; /* ← tidak ada scroll samping */
+}
+
+
+        /* Animated Background Orbs */
+/* Animated Background Orbs — Optimised */
+.orb {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.35;
+    box-shadow: 0 0 120px 40px rgba(255,255,255,0.08);
+    animation: float 28s ease-in-out infinite;
+}
+
+/* Ukuran orb diperkecil */
+.orb1 {
+    width: 220px;      /* ↓ dari 400px */
+    height: 220px;
+    background: linear-gradient(45deg, #ff6b6b, #ee5a6f);
+    top: -60px;        /* posisi diperhalus */
+    left: -60px;
+    animation-delay: 0s;
+}
+
+.orb2 {
+    width: 180px;      /* ↓ dari 350px */
+    height: 180px;
+    background: linear-gradient(45deg, #4ecdc4, #44a08d);
+    top: 40%;
+    right: -80px;
+    animation-delay: 5s;
+}
+
+.orb3 {
+    width: 160px;      /* ↓ dari 300px */
+    height: 160px;
+    background: linear-gradient(45deg, #f7b733, #fc4a1a);
+    bottom: -80px;
+    left: 35%;
+    animation-delay: 10s;
+}
+
+.orb4 {
+    width: 140px;      /* ↓ dari 250px */
+    height: 140px;
+    background: linear-gradient(45deg, #a8edea, #fed6e3);
+    top: 25%;
+    left: 25%;
+    animation-delay: 15s;
+}
+
+/* Animasi lebih lambat & tidak terlalu lompat */
+@keyframes float {
+    0%, 100% { 
+        transform: translate(0, 0) scale(1);
+    }
+    33% { 
+        transform: translate(25px, -25px) scale(1.05); /* ↓ pergerakan */
+    }
+    66% { 
+        transform: translate(-15px, 20px) scale(0.95); /* ↓ pergerakan */
+    }
+}
+
+
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(30px) saturate(180%);
+            border-radius: 40px;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5),
+                        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 60px 50px;
+            max-width: 750px;
+            width: 100%;
+            position: relative;
+            z-index: 1;
+            animation: slideUp 1s ease;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(60px) scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .title {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .title::before {
+            content: '♪';
+            position: absolute;
+            font-size: 80px;
+            top: -40px;
+            left: 10%;
+            opacity: 0.1;
+            color: #ff6b6b;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        .title::after {
+            content: '♫';
+            position: absolute;
+            font-size: 60px;
+            top: -30px;
+            right: 15%;
+            opacity: 0.1;
+            color: #4ecdc4;
+            animation: pulse 2s ease-in-out infinite 1s;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.1; }
+            50% { transform: scale(1.2); opacity: 0.2; }
+        }
+
+        .title h1 {
+            font-size: 52px;
+            font-weight: 800;
+            background: linear-gradient(120deg, #ff6b6b, #f7b733, #4ecdc4, #a8edea);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 12px;
+            animation: gradientFlow 6s ease infinite;
+            text-shadow: 0 0 40px rgba(255, 107, 107, 0.3);
+            letter-spacing: 2px;
+        }
+
+        @keyframes gradientFlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .title p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 18px;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        .inputs {
+            margin-bottom: 35px;
+        }
+
+        .input-group {
+            margin-bottom: 25px;
+            position: relative;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 10px;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 600;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            background: linear-gradient(90deg, #ff6b6b, #4ecdc4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 18px 24px;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            font-size: 16px;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            background: rgba(255, 255, 255, 0.08);
+            color: white;
+            backdrop-filter: blur(10px);
+        }
+
+        .input-group input::placeholder {
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .input-group input:focus {
+            outline: none;
+            border-color: transparent;
+            background: rgba(255, 255, 255, 0.15);
+            box-shadow: 0 0 0 3px rgba(255, 107, 107, 0.3),
+                        0 10px 30px rgba(255, 107, 107, 0.2);
+            transform: translateY(-3px);
+        }
+
+        .search-btn {
+            width: 100%;
+            padding: 20px;
+            background: linear-gradient(135deg, #ff6b6b 0%, #f7b733 50%, #4ecdc4 100%);
+            background-size: 200% 200%;
+            border: none;
+            border-radius: 20px;
+            color: white;
+            font-size: 18px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 15px 40px rgba(255, 107, 107, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            position: relative;
+            overflow: hidden;
+            animation: gradientMove 3s ease infinite;
+        }
+
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .search-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s;
+        }
+
+        .search-btn:hover::before {
+            left: 100%;
+        }
+
+        .search-btn:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 20px 60px rgba(255, 107, 107, 0.6);
+        }
+
+        .search-btn:active {
+            transform: translateY(-2px) scale(0.98);
+        }
+
+#lyricsBox {
+    margin-top: 40px;
+    padding: 30px;
+    background: linear-gradient(135deg,
+        rgba(255, 107, 107, 0.15) 0%,
+        rgba(78, 205, 196, 0.15) 100%);
+    backdrop-filter: blur(20px);
+    border-radius: 25px;
+
+    /* FIX UTAMA */
+    min-height: 200px;
+    max-height: none !important;
+    overflow: visible !important;
+
+    line-height: 1.9;
+    font-size: 15px;
+    white-space: pre-wrap !important;
+    color: rgba(255,255,255,0.95);
+}
+
+
+
+/* ⭐⭐⭐ FIX LIRIK KELUAR (PERBAIKAN INTI) ⭐⭐⭐ */
+#lyricsBox pre {
+    white-space: pre-wrap !important;     /* biar wrap */
+    word-break: break-word !important;    /* pecah kalau panjang */
+    overflow-wrap: break-word !important; /* anti overflow */
+    max-width: 100% !important;
+    font-family: inherit;                 /* biar font tidak aneh */
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+
+
+        @keyframes fadeIn {
+            from { 
+                opacity: 0;
+                transform: scale(0.95);
+            }
+            to { 
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        #lyricsBox:empty {
+            display: none;
+        }
+
+        .loading {
+            text-align: center;
+            color: #4ecdc4;
+            font-weight: 700;
+            font-size: 18px;
+            animation: glow 1.5s ease-in-out infinite;
+        }
+
+        @keyframes glow {
+            0%, 100% { 
+                text-shadow: 0 0 10px #4ecdc4;
+            }
+            50% { 
+                text-shadow: 0 0 20px #4ecdc4, 0 0 30px #4ecdc4;
+            }
+        }
+
+        .error {
+            color: #ff6b6b;
+            text-align: center;
+            font-weight: 700;
+            font-size: 18px;
+            text-shadow: 0 0 10px rgba(255, 107, 107, 0.5);
+        }
+
+        /* Sparkle Effect */
+        .sparkle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: white;
+            border-radius: 50%;
+            pointer-events: none;
+            animation: sparkleAnim 1s ease-out forwards;
+        }
+
+        @keyframes sparkleAnim {
+            0% {
+                opacity: 1;
+                transform: scale(0) translate(0, 0);
+            }
+            100% {
+                opacity: 0;
+                transform: scale(1) translate(var(--tx), var(--ty));
+            }
+        }
+
+/* ===== MOBILE FIX (max-width: 480px) ===== */
+@media (max-width: 480px) {
+
+    body {
+        padding: 10px;
+        align-items: flex-start;
+        overflow-x: hidden !important;
+    }
+
+    .container {
+        padding: 35px 22px !important;
+        border-radius: 25px;
+        max-width: 100% !important;
+    }
+
+    /* Title */
+    .title h1 {
+        font-size: 26px;
+        letter-spacing: 0.5px;
+        text-align: center;
+        line-height: 1.2;
+    }
+
+    .title p {
+        font-size: 13px;
+        text-align: center;
+    }
+
+    /* Input */
+    .input-group label {
+        font-size: 11px;
+        letter-spacing: 0.8px;
+    }
+
+    .input-group input {
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+
+    /* Button */
+    .search-btn {
+        padding: 16px;
+        font-size: 14px;
+        border-radius: 15px;
+    }
+
+    /* ===== LYRICS BOX FIX ===== */
+    #lyricsBox {
+        padding: 20px !important;
+        font-size: 14px !important;
+        line-height: 1.6 !important;
+    }
+
+    #lyricsBox pre {
+        font-size: 14px !important;
+        white-space: pre-wrap !important;
+        word-break: break-word !important;
+    }
+    /* Section tag (Chorus, Verse) */
+    .section {
+        font-size: 13px !important;
+        margin-top: 14px !important;
+        margin-bottom: 5px !important;
+    }
+
+    /* ORBS: dikecilkan + dikurangkan blur */
+    .orb {
+        opacity: 0.2;
+        filter: blur(25px);
+    }
+
+    .orb1 { width: 120px; height: 120px; top: -30px; left: -30px; }
+    .orb2 { width: 110px; height: 110px; right: -40px; }
+    .orb3 { width: 100px; height: 100px; bottom: -40px; }
+    .orb4 { width: 90px;  height: 90px;  left: 20%; }
+}

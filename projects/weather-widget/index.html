@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Dashboard Premium</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="weather-container">
+
+    <!-- CLOCK -->
+    <div class="clock-box glass">
+      <h2 id="time">--:--:--</h2>
+      <p id="date">Loading date...</p>
+    </div>
+
+    <!-- WEATHER CARD -->
+    <div class="weather-card glass">
+
+      <h2 id="cityName" class="title">Search Weather</h2>
+
+      <div class="weather-main">
+        <img id="weatherIcon" class="icon" alt="icon" />
+        <h1 id="temp" class="temp">--°C</h1>
+      </div>
+
+      <p id="weatherDesc" class="desc">Enter a city below</p>
+
+      <div class="search-box">
+        <input id="cityInput" type="text" placeholder="Enter city name..." />
+        <button id="searchBtn" class="btn-search">Search</button>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

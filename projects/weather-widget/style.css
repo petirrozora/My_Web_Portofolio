@@ -1,0 +1,116 @@
+/* BACKGROUND PREMIUM */
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+
+  background: linear-gradient(140deg, #ffdde1, #ee9ca7, #a1c4fd, #c2e9fb);
+  background-size: 300% 300%;
+  animation: bgShift 12s ease infinite;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 1rem;
+}
+
+@keyframes bgShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* CENTER CONTAINER */
+.weather-container {
+  max-width: 420px;
+  width: 100%;
+}
+
+/* GLASS CARD */
+.glass {
+  background: rgba(255,255,255,0.35);
+  backdrop-filter: blur(16px);
+  border-radius: 20px;
+  padding: 1.8rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 18px 32px rgba(0,0,0,0.15);
+  animation: fadeUp 0.8s ease forwards;
+}
+
+/* CLOCK */
+.clock-box h2 {
+  font-size: 2.2rem;
+  text-align: center;
+}
+
+.clock-box p {
+  text-align: center;
+  opacity: 0.8;
+  margin-top: 8px;
+}
+
+/* WEATHER CARD */
+.title {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.weather-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.4rem;
+}
+
+.temp {
+  font-size: 3.5rem;
+  font-weight: 800;
+}
+
+.icon {
+  width: 80px;
+}
+
+.desc {
+  text-align: center;
+  margin: 1rem 0;
+  font-size: 1.1rem;
+  opacity: 0.8;
+}
+
+/* SEARCH BOX */
+.search-box {
+  display: flex;
+  gap: 0.7rem;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 0.8rem;
+  border-radius: 14px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.btn-search {
+  background: #ff77b7;
+  color: white;
+  padding: 0.8rem 1.2rem;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.btn-search:hover {
+  background: #ff4fa5;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
